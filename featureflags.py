@@ -30,9 +30,9 @@ class FeatureFlags:
         return self.flags.get(feature_name, False)
 
     def enable(self, feature_name: str):
-        """Enable feature at runtime"""
+        
         self.flags[feature_name] = True
 
     def disable(self, feature_name: str):
-        """Disable feature at runtime"""
+        
         self.flags[feature_name] = False
